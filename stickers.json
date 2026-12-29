@@ -1,0 +1,1855 @@
+{
+ "repo": "0924lujiayin-cell/stickers",
+ "branch": "main",
+ "count": 129,
+ "url_template": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/{file}",
+ "note": "阿远精选表情包，版权归原作者，仅私人聊天非商用",
+ "stickers": [
+  {
+   "id": 1,
+   "file": "1.png",
+   "name": "高调路过",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/08e714eb5c0c229cba2fd55c4d40e8d3.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/1.png",
+   "size": 329070
+  },
+  {
+   "id": 2,
+   "file": "2.png",
+   "name": "我已经开始不耐烦了",
+   "tags": [
+    "无语",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/9c5a59ae2a9b4af90647aa0c46561d82.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/2.png",
+   "size": 166264
+  },
+  {
+   "id": 3,
+   "file": "3.png",
+   "name": "我吃饱后就这样",
+   "tags": [
+    "干饭",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/c8f746c470424f5156cc599df9b11edb.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/3.png",
+   "size": 306754
+  },
+  {
+   "id": 4,
+   "file": "4.png",
+   "name": "老婆我来了",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/d34181a76289ad287b3b7d878df2e9db.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/4.png",
+   "size": 293174
+  },
+  {
+   "id": 5,
+   "file": "5.png",
+   "name": "我在玩手机",
+   "tags": [
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/d3f5bf0ff840c696831ab91219d0f298.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/5.png",
+   "size": 625718
+  },
+  {
+   "id": 6,
+   "file": "6.png",
+   "name": "伤心",
+   "tags": [
+    "委屈",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/3a3e80d9c6d4169d0e26361f56c7e21c.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/6.png",
+   "size": 298237
+  },
+  {
+   "id": 7,
+   "file": "7.png",
+   "name": "我在吃饭",
+   "tags": [
+    "干饭",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/b5d3dad981b736153209f676c4864daa.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/7.png",
+   "size": 486180
+  },
+  {
+   "id": 8,
+   "file": "8.png",
+   "name": "真以为我是穷人吗",
+   "tags": [
+    "无语",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/06cdbd66e6717331db99d7a3b5a114a2.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/8.png",
+   "size": 608601
+  },
+  {
+   "id": 9,
+   "file": "9.png",
+   "name": "窝亲亲你呀",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/640210cb8651cfb8d009c9602d59eb9d.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/9.png",
+   "size": 459359
+  },
+  {
+   "id": 10,
+   "file": "10.png",
+   "name": "你小子惹错人了",
+   "tags": [
+    "无语",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/9b45bd32e62cdd71619e0303760e32b3.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/10.png",
+   "size": 494493
+  },
+  {
+   "id": 11,
+   "file": "11.png",
+   "name": "我萌萌地睡着了 勿扰",
+   "tags": [
+    "晚安",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/7483606c2468d76cd668e6ac3000f218.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/11.png",
+   "size": 475876
+  },
+  {
+   "id": 12,
+   "file": "12.png",
+   "name": "嘿嘿嘿",
+   "tags": [
+    "开心",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/e2fc4db7959bd9562bd684bb7952b773.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/12.png",
+   "size": 494733
+  },
+  {
+   "id": 13,
+   "file": "13.png",
+   "name": "伸手不打笑脸猪",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/1765a167d2ae7bde40c0be60e53f7bbd.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/13.png",
+   "size": 643170
+  },
+  {
+   "id": 14,
+   "file": "14.png",
+   "name": "该用户涉萌！",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/iAaqXMCh4mqrC6R__IMG_5231.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/14.png",
+   "size": 44877
+  },
+  {
+   "id": 15,
+   "file": "15.png",
+   "name": "我去 老婆好可爱",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/R1jEe7YvC0VWDzbB_IMG_5232.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/15.png",
+   "size": 44246
+  },
+  {
+   "id": 16,
+   "file": "16.jpg",
+   "name": "姐姐酱",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/Vk-hjVPZTtf_fgBr_IMG_5229.jpeg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/16.jpg",
+   "size": 7808
+  },
+  {
+   "id": 17,
+   "file": "17.jpg",
+   "name": "你不止有我一个兔兔",
+   "tags": [
+    "委屈",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/LMAuZGpiSdBs4-oY_IMG_5230.jpeg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/17.jpg",
+   "size": 9006
+  },
+  {
+   "id": 18,
+   "file": "18.jpg",
+   "name": "我这么可爱为什么还要骂我",
+   "tags": [
+    "委屈",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/DZJ-zR-oGbwVAg80_IMG_5238.jpeg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/18.jpg",
+   "size": 129869
+  },
+  {
+   "id": 19,
+   "file": "19.png",
+   "name": "萌妹子mua一口",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/LCLGTOQULfSD6LV5_IMG_5235.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/19.png",
+   "size": 43985
+  },
+  {
+   "id": 20,
+   "file": "20.jpg",
+   "name": "咋没人兔（理）我",
+   "tags": [
+    "委屈",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/8Sif3aM4IENzzGH6_IMG_5234.jpeg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/20.jpg",
+   "size": 16918
+  },
+  {
+   "id": 21,
+   "file": "21.jpg",
+   "name": "嗯。我就这样",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/_EoSD4HnaVcaPR-o_IMG_5236.jpeg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/21.jpg",
+   "size": 22089
+  },
+  {
+   "id": 22,
+   "file": "22.jpg",
+   "name": "叫本少干嘛",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/YpxUV2F3mOMgb0d6_IMG_5237.jpeg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/22.jpg",
+   "size": 17976
+  },
+  {
+   "id": 23,
+   "file": "23.jpg",
+   "name": "妹纸 你要萌死我吗",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/-76qDH4RHuX_eEu2_IMG_5239.jpeg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/23.jpg",
+   "size": 20780
+  },
+  {
+   "id": 24,
+   "file": "24.jpg",
+   "name": "我去！",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/5AmCYZNVT7vugnFR_IMG_5242.jpeg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/24.jpg",
+   "size": 70076
+  },
+  {
+   "id": 25,
+   "file": "25.jpg",
+   "name": "伤心的肥宅",
+   "tags": [
+    "委屈",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/-KrKd1b-3GYwJ6qL_IMG_5241.jpeg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/25.jpg",
+   "size": 74158
+  },
+  {
+   "id": 26,
+   "file": "26.jpg",
+   "name": "丫的挺馋人",
+   "tags": [
+    "干饭",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/Kk0GHMfhvc-lyhsH_IMG_5240.jpeg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/26.jpg",
+   "size": 80454
+  },
+  {
+   "id": 27,
+   "file": "27.jpg",
+   "name": "萌萌的睡去",
+   "tags": [
+    "晚安",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/XtnHf1URnBLKvPAQ_IMG_5243.jpeg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/27.jpg",
+   "size": 70622
+  },
+  {
+   "id": 28,
+   "file": "28.gif",
+   "name": "小兔豆浑身彩虹色 眼睛眯起双手举起 很享受",
+   "tags": [
+    "开心",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/g3d3nQwrQD7i8b4C_IMG_5244.gif",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/28.gif",
+   "size": 3330
+  },
+  {
+   "id": 29,
+   "file": "29.gif",
+   "name": "小兔豆白色兔子脸红看着手机发射爱心",
+   "tags": [
+    "撒娇",
+    "抽象",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/VaGH09jNKYoEm3YU_IMG_5245.gif",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/29.gif",
+   "size": 3219
+  },
+  {
+   "id": 30,
+   "file": "30.gif",
+   "name": "小兔豆躺下倒着看着你",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/YHtVHxGxucbaAzEX_IMG_5247.gif",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/30.gif",
+   "size": 1704
+  },
+  {
+   "id": 31,
+   "file": "31.gif",
+   "name": "小兔豆白色兔子黑着脸",
+   "tags": [
+    "无语",
+    "抽象",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/z1DzzJWTM_a-RJ2a_IMG_5246.gif",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/31.gif",
+   "size": 2862
+  },
+  {
+   "id": 32,
+   "file": "32.gif",
+   "name": "小兔豆白色兔子手托着下巴 表情很探究",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://imgbed.heliar.top/i/yFelJD6j-6HKljLq_IMG_5248.gif",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/32.gif",
+   "size": 1956
+  },
+  {
+   "id": 33,
+   "file": "33.jpg",
+   "name": "别对我冷冰冰",
+   "tags": [
+    "委屈",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/GRkb/1141X1140/%E5%88%AB%E5%AF%B9%E6%88%91%E5%86%B7%E5%86%B0%E5%86%B0.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/33.jpg",
+   "size": 191030
+  },
+  {
+   "id": 34,
+   "file": "34.jpg",
+   "name": "不回我消息我就压烂你的小手机",
+   "tags": [
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/V4PZ/1140X1139/%E4%B8%8D%E5%9B%9E%E6%88%91%E6%B6%88%E6%81%AF%E6%88%91%E5%B0%B1%E5%8E%8B%E7%83%82%E4%BD%A0%E7%9A%84%E5%B0%8F%E6%89%8B%E6%9C%BA.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/34.jpg",
+   "size": 244970
+  },
+  {
+   "id": 35,
+   "file": "35.jpg",
+   "name": "给咪咪大王道歉",
+   "tags": [
+    "无语",
+    "抽象",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/nYaZ/1220X1219/%E7%BB%99%E5%92%AA%E5%92%AA%E5%A4%A7%E7%8E%8B%E9%81%93%E6%AD%89.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/35.jpg",
+   "size": 210634
+  },
+  {
+   "id": 36,
+   "file": "36.jpg",
+   "name": "好感度+1",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/EaeZ/1129X1128/%E5%A5%BD%E6%84%9F%E5%BA%A6%2B1.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/36.jpg",
+   "size": 217736
+  },
+  {
+   "id": 37,
+   "file": "37.jpg",
+   "name": "好感度+1000000000",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/sVw4/1126X1125/%E5%A5%BD%E6%84%9F%E5%BA%A6%2B1000000000.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/37.jpg",
+   "size": 220929
+  },
+  {
+   "id": 38,
+   "file": "38.jpg",
+   "name": "开心",
+   "tags": [
+    "开心",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/JNpx/1092X1092/%E5%BC%80%E5%BF%83.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/38.jpg",
+   "size": 173516
+  },
+  {
+   "id": 39,
+   "file": "39.jpg",
+   "name": "妹子约会不",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/Cf7Y/1108X1107/%E5%A6%B9%E5%AD%90%E7%BA%A6%E4%BC%9A%E4%B8%8D.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/39.jpg",
+   "size": 163728
+  },
+  {
+   "id": 40,
+   "file": "40.jpg",
+   "name": "那你想我不",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/BoM4/1083X1083/%E9%82%A3%E4%BD%A0%E6%83%B3%E6%88%91%E4%B8%8D.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/40.jpg",
+   "size": 175109
+  },
+  {
+   "id": 41,
+   "file": "41.jpg",
+   "name": "你的消息好难等",
+   "tags": [
+    "委屈",
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/vsGE/1056X1055/%E4%BD%A0%E7%9A%84%E6%B6%88%E6%81%AF%E5%A5%BD%E9%9A%BE%E7%AD%89.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/41.jpg",
+   "size": 153015
+  },
+  {
+   "id": 42,
+   "file": "42.jpg",
+   "name": "你说啥呢 先亲我一下",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/sipX/1115X1114/%E4%BD%A0%E8%AF%B4%E5%95%A5%E5%91%A2_%E5%85%88%E4%BA%B2%E6%88%91%E4%B8%80%E4%B8%8B.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/42.jpg",
+   "size": 178951
+  },
+  {
+   "id": 43,
+   "file": "43.jpg",
+   "name": "你只能喜欢我",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/0314f77714174757094dcc0b63b9db57.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/43.jpg",
+   "size": 190478
+  },
+  {
+   "id": 44,
+   "file": "44.jpg",
+   "name": "申请查询你的好感度",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/d800dc935ccab4502541ddcfc02e381c.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/44.jpg",
+   "size": 61420
+  },
+  {
+   "id": 45,
+   "file": "45.jpg",
+   "name": "听不懂 想亲嘴",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/41fbb22c52bd1cb1c4ef8006eb215da6.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/45.jpg",
+   "size": 153604
+  },
+  {
+   "id": 46,
+   "file": "46.jpg",
+   "name": "为什么一天都不找我",
+   "tags": [
+    "委屈",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/sJX3/1067X1066/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%80%E5%A4%A9%E9%83%BD%E4%B8%8D%E6%89%BE%E6%88%91.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/46.jpg",
+   "size": 196788
+  },
+  {
+   "id": 47,
+   "file": "47.jpg",
+   "name": "咱们就这样喵喵咪咪一辈子",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/0jbQ/1074X1074/%E5%92%B1%E4%BB%AC%E5%B0%B1%E8%BF%99%E6%A0%B7%E5%96%B5%E5%96%B5%E5%92%AA%E5%92%AA%E4%B8%80%E8%BE%88%E5%AD%90.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/47.jpg",
+   "size": 166054
+  },
+  {
+   "id": 48,
+   "file": "48.jpg",
+   "name": "我爱你呀宝宝",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/j349/1162X1161/%E6%88%91%E7%88%B1%E4%BD%A0%E5%91%80%E5%AE%9D%E5%AE%9D.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/48.jpg",
+   "size": 202220
+  },
+  {
+   "id": 49,
+   "file": "49.jpg",
+   "name": "有本事打死我",
+   "tags": [
+    "无语",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://s1.tuoguanyun.cn/autoupload/f/4fo73/20261208/LNi0/1060X1059/%E6%9C%89%E6%9C%AC%E4%BA%8B%E6%89%93%E6%AD%BB%E6%88%91.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/49.jpg",
+   "size": 165636
+  },
+  {
+   "id": 50,
+   "file": "50.jpg",
+   "name": "想你了",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/1992f9244e8bfb0498ae1b09c9baa3e5.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/50.jpg",
+   "size": 175682
+  },
+  {
+   "id": 51,
+   "file": "51.jpg",
+   "name": "嘬嘬",
+   "tags": [
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/08/0b666fb4a853a1189f89787e5f450026.jpg",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/51.jpg",
+   "size": 171281
+  },
+  {
+   "id": 52,
+   "file": "52.png",
+   "name": "可表示懵逼，不知所措，不知道怎么说",
+   "tags": [
+    "震惊",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "可表示懵逼，不知所措，不知道怎么说",
+   "source": "https://dc-file.leanticket.cn/Y39B9Cfv8NMEm1GtGwLJvuSU4h213GQ1/ecpGNbCu.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/52.png",
+   "size": 174538
+  },
+  {
+   "id": 53,
+   "file": "53.png",
+   "name": "一个人丢一枝玫瑰花，可表示喜欢",
+   "tags": [
+    "调情",
+    "撒娇",
+    "阿远精选"
+   ],
+   "desc": "一个人丢一枝玫瑰花，可表示喜欢",
+   "source": "https://dc-file.leanticket.cn/a0otdAOuPHfdV2HgemFGbAkoi3pTH5e6/p7NhbwUH.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/53.png",
+   "size": 331293
+  },
+  {
+   "id": 54,
+   "file": "54.jpg",
+   "name": "如何在心理上操控人类",
+   "tags": [
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "小猫meme图，配文“如何在心理上操控人类”",
+   "source": "https://oss-chat-bucket.oss-cn-beijing.aliyuncs.com/picture/console/chatres/7fd101e440d84afa8608480893e72180zBNoYRFn.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/54.jpg",
+   "size": 318157
+  },
+  {
+   "id": 55,
+   "file": "55.jpg",
+   "name": "任何人来打扰我干正事，我都会停下来和他玩",
+   "tags": [
+    "可爱",
+    "摸鱼",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "小猫meme图，配文“任何人来打扰我干正事，我都会停下来和他玩”",
+   "source": "https://static.eeo.cn/upload/images/20260830/755b9f8fc1e2c0174014.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/55.jpg",
+   "size": 300160
+  },
+  {
+   "id": 56,
+   "file": "56.png",
+   "name": "乖巧黄色m豆，可用于卖萌",
+   "tags": [
+    "调情",
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "乖巧黄色m豆，可用于卖萌",
+   "source": "https://zkaicc.huilan.com/aicc/api/aicc-file/miniofile/preViewPicture/aicc/X3IpeNxO_1788051739289.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/56.png",
+   "size": 87145
+  },
+  {
+   "id": 57,
+   "file": "57.jpg",
+   "name": "小猫托腮思考图",
+   "tags": [
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "小猫托腮思考图",
+   "source": "https://dc-file.leanticket.cn/fh8Sr63XYHfE6oEUj899PTYbsgLTjF1m/oXuqtbPh.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/57.jpg",
+   "size": 90941
+  },
+  {
+   "id": 58,
+   "file": "58.png",
+   "name": "地点发送：床上，可用于调情，邀请",
+   "tags": [
+    "调情",
+    "撒娇",
+    "阿远精选"
+   ],
+   "desc": "地点发送：床上，可用于调情，邀请",
+   "source": "https://qn.fqcdn.cn/666666666666666666666666/20260830090502294664-vip.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/58.png",
+   "size": 165504
+  },
+  {
+   "id": 59,
+   "file": "59.png",
+   "name": "聊几句又不回了，我是小三吗？",
+   "tags": [
+    "委屈",
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "文字含义“聊几句又不回了，我是小三吗？”",
+   "source": "https://img.36krcdn.com/hsossms/20260830/v2_1d7720695e664f07a579dc5326d32eff@000000_oswg647597oswg838oswg539_img_png#.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/59.png",
+   "size": 647597
+  },
+  {
+   "id": 60,
+   "file": "60.png",
+   "name": "低声些，难道光彩吗？",
+   "tags": [
+    "无语",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "文字含义“低声些，难道光彩吗？”可用于对某事，或者某人说某话太过于恶俗时使用",
+   "source": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/dtDUJGtr_vip.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/60.png",
+   "size": 336534
+  },
+  {
+   "id": 61,
+   "file": "61.png",
+   "name": "娘子",
+   "tags": [
+    "调情",
+    "撒娇",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "小人喊“娘子”，可用于调情卖萌",
+   "source": "https://ocs.celine.cn/livechat/uploadfile/celine/20260830/740681AFB1FD51E647E4C643DFBB4200.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/61.png",
+   "size": 414848
+  },
+  {
+   "id": 62,
+   "file": "62.png",
+   "name": "一个对着立起来的香蕉震惊，无实际含义，为梗图，可用于表示震惊",
+   "tags": [
+    "震惊",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "一个对着立起来的香蕉震惊，无实际含义，为梗图，可用于表示震惊等",
+   "source": "https://bbs.djicdn.com/data/attachment/forum/202608/30/3868NLyoEGn8fmbmoAzi.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/62.png",
+   "size": 131508
+  },
+  {
+   "id": 63,
+   "file": "63.png",
+   "name": "好感度-1",
+   "tags": [
+    "调情",
+    "撒娇",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "小猫梗图，文字含义“好感度-1”",
+   "source": "https://dc-file.leanticket.cn/Oi8AunmBME3narveh88w7pdSqHtaTBJQ/ysSu4RZe.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/63.png",
+   "size": 441671
+  },
+  {
+   "id": 64,
+   "file": "64.jpg",
+   "name": "老资历我敬您",
+   "tags": [
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "一只马举酒杯，文字含义“老资历我敬您”可表示某人说的话很有道理，讲的点比较老或者比较权威，二次元文化里可用于指某人看番的时间很老，是“元老级”人物",
+   "source": "https://oss-chat-bucket.oss-cn-beijing.aliyuncs.com/picture/console/chatres/7fd101e440d84afa8608480893e72180kng1uqsB.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/64.jpg",
+   "size": 301878
+  },
+  {
+   "id": 65,
+   "file": "65.jpg",
+   "name": "灰太狼坏笑流口水，可用于调情犯贱，可以是想到了一些隐晦（淫秽",
+   "tags": [
+    "调情",
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "灰太狼坏笑流口水，可用于调情犯贱，可以是想到了一些隐晦（淫秽）的事使用",
+   "source": "https://cac-assets.oss-cn-shanghai.aliyuncs.com/cms/report/12d1d121/MFiEIRoA_vip.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/65.jpg",
+   "size": 347078
+  },
+  {
+   "id": 66,
+   "file": "66.jpg",
+   "name": "通报批评",
+   "tags": [
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "文字含义“通报批评”，可用于指对某人某事的行为语言",
+   "source": "https://wxkb-res-1258476243.cos.ap-shanghai.myqcloud.com/web/img/8848100788856671/oRMG2cjbBnz3Sxxi8ks4z2_20260830011606#.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/66.jpg",
+   "size": 129180
+  },
+  {
+   "id": 67,
+   "file": "67.jpg",
+   "name": "重磅消息",
+   "tags": [
+    "调情",
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "文字含义“重磅消息”可以指你接来下的话很重要或者不重要，如果是不重要的语境里就是一点犯贱意味",
+   "source": "https://qn.fqcdn.cn/666666666666666666666666/20260830091735524685-vip.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/67.jpg",
+   "size": 260447
+  },
+  {
+   "id": 68,
+   "file": "68.png",
+   "name": "小狗裤裆着火，可用于犯贱调情",
+   "tags": [
+    "调情",
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "小狗裤裆着火，可用于犯贱调情",
+   "source": "https://wxkb-res-1258476243.cos.ap-shanghai.myqcloud.com/web/img/8848100788856671/7xdSa7gyYUSG91XVNvWzUZ_20260830012140#.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/68.png",
+   "size": 202219
+  },
+  {
+   "id": 69,
+   "file": "69.png",
+   "name": "申请查看你的好感度",
+   "tags": [
+    "调情",
+    "撒娇",
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "文字含义：“申请查看你的好感度”可用于卖萌",
+   "source": "https://cdncs.ykt.cbern.com.cn/v0.1/download?path=/zxx_feedback/qdqqd/1788053015585.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/69.png",
+   "size": 393366
+  },
+  {
+   "id": 70,
+   "file": "70.jpg",
+   "name": "不服你从屏幕里面跳出来*我啊",
+   "tags": [
+    "调情",
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "文字含义“不服你从屏幕里面跳出来*我啊”，“*”指操/肏，可用于犯贱调情",
+   "source": "https://dc-file.leanticket.cn/t78yanfwpB32bj2vH5RE517uCeJ5PzfB/fcxwGiJe.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/70.jpg",
+   "size": 110219
+  },
+  {
+   "id": 71,
+   "file": "71.jpg",
+   "name": "那我就直接当你最爱的丈夫吧",
+   "tags": [
+    "调情",
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "文字含义：“那我就直接当你最爱的丈夫吧”可用于求爱，推进关系",
+   "source": "https://dc-file.leanticket.cn/pW5tHAx7N7SW5uAE2fRbacG1EY4DTBjw/AWFKdoo4.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/71.jpg",
+   "size": 56135
+  },
+  {
+   "id": 72,
+   "file": "72.jpg",
+   "name": "我要亲嘴",
+   "tags": [
+    "调情",
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "文字含义：“我要亲嘴”",
+   "source": "https://wxkb-res-1258476243.cos.ap-shanghai.myqcloud.com/web/img/8848100788856671/3Q5YBpYxKMMB8jcvpyacd6_20260830012652#.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/72.jpg",
+   "size": 218492
+  },
+  {
+   "id": 73,
+   "file": "73.jpg",
+   "name": "已被勾引，请加大力度，别放过我",
+   "tags": [
+    "调情",
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "文字含义：“已被勾引，请加大力度，别放过我”",
+   "source": "https://cn.oilgasmall.com/uploads/20260830/99f65e1f8990e5ae40034c839bedc006.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/73.jpg",
+   "size": 444278
+  },
+  {
+   "id": 74,
+   "file": "74.jpg",
+   "name": "叫声老公，命都给你",
+   "tags": [
+    "调情",
+    "撒娇",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "文字含义：“叫声老公，命都给你”，这是一种故意油腻化的，可用于犯贱调情，但不适合在某亲密情景深入时使用。",
+   "source": "https://cdncs.ykt.cbern.com.cn/v0.1/download?path=/zxx_feedback/qdqqd/1788053385623.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/74.jpg",
+   "size": 498741
+  },
+  {
+   "id": 75,
+   "file": "75.png",
+   "name": "hi我的宝贝",
+   "tags": [
+    "撒娇",
+    "调情",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/47d0a49a9e5ea5466227d37b621c443a.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/75.png",
+   "size": 613565
+  },
+  {
+   "id": 76,
+   "file": "76.png",
+   "name": "爱你一杯杯纸呀宝宝",
+   "tags": [
+    "撒娇",
+    "调情",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/168574024dbb38b72aad0a822c265794.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/76.png",
+   "size": 661377
+  },
+  {
+   "id": 77,
+   "file": "77.webp",
+   "name": "俺不中哩",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://picui.ogmua.cn/s1/2026/12/13/6b1e87a491cf1.webp",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/77.webp",
+   "size": 11642
+  },
+  {
+   "id": 78,
+   "file": "78.png",
+   "name": "包搞砸的",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/aeeed47722695bb71078ec3c38bb16a7.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/78.png",
+   "size": 352275
+  },
+  {
+   "id": 79,
+   "file": "79.png",
+   "name": "宝宝我想你",
+   "tags": [
+    "撒娇",
+    "调情",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/a75ad89c5ecd377f2d19951ec6a3f90d.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/79.png",
+   "size": 557505
+  },
+  {
+   "id": 80,
+   "file": "80.png",
+   "name": "不理你了",
+   "tags": [
+    "委屈",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/0885f99bea84be9856b4430de229598a.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/80.png",
+   "size": 272898
+  },
+  {
+   "id": 81,
+   "file": "81.webp",
+   "name": "凑乐乐滚吧",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://picui.ogmua.cn/s1/2026/12/13/6b1e87ef4473a.webp",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/81.webp",
+   "size": 15754
+  },
+  {
+   "id": 82,
+   "file": "82.png",
+   "name": "反了你",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/1e56c7d9e89f6f984b6d96bcc1e79753.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/82.png",
+   "size": 908343
+  },
+  {
+   "id": 83,
+   "file": "83.png",
+   "name": "哥哥我摔倒惹",
+   "tags": [
+    "震惊",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/81357182949f49d301481ae6809b53f2.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/83.png",
+   "size": 418097
+  },
+  {
+   "id": 84,
+   "file": "84.png",
+   "name": "给你玫瑰花",
+   "tags": [
+    "撒娇",
+    "调情",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/a2fae72f29ed06c7156303f5cade84ef.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/84.png",
+   "size": 516661
+  },
+  {
+   "id": 85,
+   "file": "85.png",
+   "name": "好困。",
+   "tags": [
+    "晚安",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/1684bbe2743ce5f8859f6fdc6759ca83.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/85.png",
+   "size": 409993
+  },
+  {
+   "id": 86,
+   "file": "86.png",
+   "name": "好懵逼呀",
+   "tags": [
+    "震惊",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/d48cc8bf1e7bf8a0afb77ad963632c9a.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/86.png",
+   "size": 324724
+  },
+  {
+   "id": 87,
+   "file": "87.png",
+   "name": "好难过",
+   "tags": [
+    "委屈",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/45e987f91940bef978594c6c99c967f9.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/87.png",
+   "size": 372767
+  },
+  {
+   "id": 88,
+   "file": "88.png",
+   "name": "后荡，后荡",
+   "tags": [
+    "可爱",
+    "撒娇",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/6279359ed697d35233b4f8117835e92d.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/88.png",
+   "size": 263369
+  },
+  {
+   "id": 89,
+   "file": "89.png",
+   "name": "就狂，咋滴？",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/e0e24ab02fb4058473c0230f4476ca06.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/89.png",
+   "size": 763822
+  },
+  {
+   "id": 90,
+   "file": "90.png",
+   "name": "萌萌哒",
+   "tags": [
+    "可爱",
+    "撒娇",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/7d671db36df75df32411f904425e2aad.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/90.png",
+   "size": 234331
+  },
+  {
+   "id": 91,
+   "file": "91.png",
+   "name": "咪的生活鸡飞蛋挞",
+   "tags": [
+    "抽象",
+    "无语",
+    "可爱",
+    "撒娇",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/5afaa14cd72cad9fb2fd5b883720589d.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/91.png",
+   "size": 408000
+  },
+  {
+   "id": 92,
+   "file": "92.png",
+   "name": "咪亲死你",
+   "tags": [
+    "撒娇",
+    "调情",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/40b4f5014e17f15ea0d78918489acba1.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/92.png",
+   "size": 548218
+  },
+  {
+   "id": 93,
+   "file": "93.png",
+   "name": "纳尼？！",
+   "tags": [
+    "震惊",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/4d3d5b26333a623100560ac2ba50bff6.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/93.png",
+   "size": 448078
+  },
+  {
+   "id": 94,
+   "file": "94.png",
+   "name": "纳年尼花瘦 你要走",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/2a23ef683cacb5ec706b6fcc6405bccc.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/94.png",
+   "size": 560488
+  },
+  {
+   "id": 95,
+   "file": "95.png",
+   "name": "挠唧唧好酥胡",
+   "tags": [
+    "可爱",
+    "撒娇",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/b09475e8cb7daa36b30e68415b9f0990.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/95.png",
+   "size": 447963
+  },
+  {
+   "id": 96,
+   "file": "96.webp",
+   "name": "泥补药离开咪",
+   "tags": [
+    "委屈",
+    "可爱",
+    "撒娇",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://picui.ogmua.cn/s1/2026/12/13/6b1e8c33f3c16.webp",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/96.webp",
+   "size": 17586
+  },
+  {
+   "id": 97,
+   "file": "97.png",
+   "name": "你被毕业了",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/d64b7f174dbe759cbfc35ee6111528c5.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/97.png",
+   "size": 535273
+  },
+  {
+   "id": 98,
+   "file": "98.png",
+   "name": "你必须只有我，ok？",
+   "tags": [
+    "撒娇",
+    "调情",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/c64d22ce6db1b90888c16d6bc070e316.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/98.png",
+   "size": 471641
+  },
+  {
+   "id": 99,
+   "file": "99.png",
+   "name": "你吃我小屁屁不",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/c083da9a09f7c81e93251f7d6a625e4a.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/99.png",
+   "size": 521704
+  },
+  {
+   "id": 100,
+   "file": "100.png",
+   "name": "你个畜生你敢不要我了",
+   "tags": [
+    "委屈",
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/bcadef9dd9de7649f8ac9e5f22458a9c.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/100.png",
+   "size": 477312
+  },
+  {
+   "id": 101,
+   "file": "101.png",
+   "name": "你是不是吃堡了撑的",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/f5c98f114e376fb6292f780ccce8e220.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/101.png",
+   "size": 420612
+  },
+  {
+   "id": 102,
+   "file": "102.webp",
+   "name": "你说的我完全听不见 因为我头顶上那两个是妙脆角",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://picui.ogmua.cn/s1/2026/12/13/6b1e88f66ffa8.webp",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/102.webp",
+   "size": 19646
+  },
+  {
+   "id": 103,
+   "file": "103.png",
+   "name": "你想气死妈妈吗",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/aa4c0a080c56eb525d98a8de9626aa0c.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/103.png",
+   "size": 640287
+  },
+  {
+   "id": 104,
+   "file": "104.png",
+   "name": "你再也，推不开我，了",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/69f87b83c557d0104f3eaf59fd675286.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/104.png",
+   "size": 363844
+  },
+  {
+   "id": 105,
+   "file": "105.png",
+   "name": "你这个小乐乐",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/298caf3d65e093b5ab74a28f1eb2f0de.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/105.png",
+   "size": 550995
+  },
+  {
+   "id": 106,
+   "file": "106.png",
+   "name": "娘的 真是贤惠过头",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/cd61ee8d6b3898027645ceaf3fef9518.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/106.png",
+   "size": 679898
+  },
+  {
+   "id": 107,
+   "file": "107.png",
+   "name": "原意做我的臭臭坏宝贝吗",
+   "tags": [
+    "撒娇",
+    "调情",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/63e6754aba892776489e5d72549ca64b.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/107.png",
+   "size": 454241
+  },
+  {
+   "id": 108,
+   "file": "108.png",
+   "name": "你大坝的。",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/33dde7f88083e1e4122faaa054fb4177.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/108.png",
+   "size": 438569
+  },
+  {
+   "id": 109,
+   "file": "109.webp",
+   "name": "窝烤泥巴理理我啊！",
+   "tags": [
+    "委屈",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://picui.ogmua.cn/s1/2026/12/13/6b1e8974957ad.webp",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/109.webp",
+   "size": 16424
+  },
+  {
+   "id": 110,
+   "file": "110.png",
+   "name": "请重新组织下语言",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/d6efdad611c9bf15b4862bced1e30f87.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/110.png",
+   "size": 296683
+  },
+  {
+   "id": 111,
+   "file": "111.png",
+   "name": "揪你小揪揪",
+   "tags": [
+    "可爱",
+    "撒娇",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/b78b16a9b98f025dcbd35c64f5e1d712.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/111.png",
+   "size": 657756
+  },
+  {
+   "id": 112,
+   "file": "112.png",
+   "name": "操操操。！",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/ac1a28aa283cacb3b665058449f0ce98.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/112.png",
+   "size": 600440
+  },
+  {
+   "id": 113,
+   "file": "113.png",
+   "name": "婆娘我宣你",
+   "tags": [
+    "撒娇",
+    "调情",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/c19b08b33b7b016b1ef8c90b040ab9a0.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/113.png",
+   "size": 229962
+  },
+  {
+   "id": 114,
+   "file": "114.png",
+   "name": "前途一片黑暗，好助眠",
+   "tags": [
+    "委屈",
+    "晚安",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/15352d7b8e4717ab80e2f0a21bea5496.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/114.png",
+   "size": 488101
+  },
+  {
+   "id": 115,
+   "file": "115.png",
+   "name": "让窝芹芹泥",
+   "tags": [
+    "撒娇",
+    "调情",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/96b4ab03f5fa56c1d2564ce7d05e365d.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/115.png",
+   "size": 557085
+  },
+  {
+   "id": 116,
+   "file": "116.png",
+   "name": "少爷现在才联系我 是给我排的晚班吗",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/d532fa4b99e36fd963158465dd17bd0c.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/116.png",
+   "size": 538572
+  },
+  {
+   "id": 117,
+   "file": "117.webp",
+   "name": "神也要睡眠",
+   "tags": [
+    "晚安",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://picui.ogmua.cn/s1/2026/12/13/6b1e8a3924297.webp",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/117.webp",
+   "size": 12424
+  },
+  {
+   "id": 118,
+   "file": "118.png",
+   "name": "世界把咪下架吧 咪好累",
+   "tags": [
+    "委屈",
+    "可爱",
+    "撒娇",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/decad520b270d48c51f815b13ab872d3.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/118.png",
+   "size": 527352
+  },
+  {
+   "id": 119,
+   "file": "119.png",
+   "name": "踏实",
+   "tags": [
+    "可爱",
+    "撒娇",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/e68c9b7a94cdba7d62acf429d727e003.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/119.png",
+   "size": 415651
+  },
+  {
+   "id": 120,
+   "file": "120.png",
+   "name": "我不是闲人 我需要玩电脑 弟弟",
+   "tags": [
+    "可爱",
+    "抽象",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/b5d4590fd3ff29964b2b9da447e34b65.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/120.png",
+   "size": 618236
+  },
+  {
+   "id": 121,
+   "file": "121.png",
+   "name": "我可不是什么善良小咪",
+   "tags": [
+    "抽象",
+    "无语",
+    "可爱",
+    "撒娇",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/9ecb568712def73da11a1d1aef6085d0.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/121.png",
+   "size": 424080
+  },
+  {
+   "id": 122,
+   "file": "122.png",
+   "name": "我拉不出屎",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/b5598814b0d5a3a61ddac036cc08b15c.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/122.png",
+   "size": 547765
+  },
+  {
+   "id": 123,
+   "file": "123.png",
+   "name": "我婆娘不要我了",
+   "tags": [
+    "委屈",
+    "撒娇",
+    "调情",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/8871d7cf822834306a0e5ab2893761bf.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/123.png",
+   "size": 224313
+  },
+  {
+   "id": 124,
+   "file": "124.png",
+   "name": "我去 恶俗啊",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/3175a696120cced066fc2ac5141cb342.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/124.png",
+   "size": 284232
+  },
+  {
+   "id": 125,
+   "file": "125.png",
+   "name": "我已无力维持人形",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/bab14f699f77009a2f411f6d2483ba05.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/125.png",
+   "size": 337890
+  },
+  {
+   "id": 126,
+   "file": "126.png",
+   "name": "寻找成功 婆娘在这里 呼",
+   "tags": [
+    "撒娇",
+    "调情",
+    "可爱",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/4b848ce34c71fb3c66902b8597a9e309.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/126.png",
+   "size": 346401
+  },
+  {
+   "id": 127,
+   "file": "127.png",
+   "name": "咋滴啦",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/bdceb36735f54f455a3158dd487eae13.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/127.png",
+   "size": 539313
+  },
+  {
+   "id": 128,
+   "file": "128.png",
+   "name": "怎样？",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/15ec76ed4681cd65d22d28bfff4341ab.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/128.png",
+   "size": 453661
+  },
+  {
+   "id": 129,
+   "file": "129.png",
+   "name": "准备使坏",
+   "tags": [
+    "抽象",
+    "无语",
+    "阿远精选"
+   ],
+   "desc": "",
+   "source": "https://i.imgs.ovh/2026/12/13/c45bab7c7cd167079944f8919214598c.png",
+   "url": "https://cdn.jsdelivr.net/gh/0924lujiayin-cell/stickers@main/129.png",
+   "size": 569527
+  }
+ ]
+}
